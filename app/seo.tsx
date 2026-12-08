@@ -22,6 +22,6 @@ export function BreadcrumbData({items}:{items:[string,string][]}){
  return <StructuredData data={{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:items.map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:absoluteUrl(path)}))}}/>;
 }
 export function StudioData(){return <StructuredData data={[
- {'@context':'https://schema.org','@type':'Organization','@id':organizationId,name:'Midnight Studios',url:siteOrigin,logo:{'@type':'ImageObject',url:absoluteUrl('/assets/logo.svg'),width:490,height:622},image:absoluteUrl(socialImage),description:studioDescription,email:'founder@midnightstudios.app',address:{'@type':'PostalAddress',addressLocality:'Doha',addressCountry:'QA'}},
+ {'@context':'https://schema.org','@type':'Organization','@id':organizationId,name:'Midnight Studios',url:siteOrigin,logo:{'@type':'ImageObject',url:absoluteUrl('/assets/logo.svg'),width:490,height:622},image:absoluteUrl(socialImage),description:studioDescription,email:'founder@midnightstudiosgames.com',address:{'@type':'PostalAddress',addressLocality:'Doha',addressCountry:'QA'}},
  {'@context':'https://schema.org','@type':'WebSite','@id':absoluteUrl('/#website'),name:'Midnight Studios',url:siteOrigin,inLanguage:'en',publisher:{'@id':organizationId}}
 ]}/>}

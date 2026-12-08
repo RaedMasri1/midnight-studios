@@ -15,7 +15,7 @@ export function Action({ href, children, light = false }: { href: string; childr
 }
 export function CinematicFooter() {
   return <footer className={`${styles.footer} ${footerStyles.footer}`} data-cinematic="footer"><div className={`wrap ${footerStyles.inner}`}>
-    <div className={footerStyles.contact} data-footer-contact><div><h2>Get in touch.</h2></div><a href="mailto:founder@midnightstudios.app">founder@midnightstudios.app<Arrow circle /></a></div>
+    <div className={footerStyles.contact} data-footer-contact><div><h2>Get in touch.</h2></div><a href="mailto:founder@midnightstudiosgames.com">founder@midnightstudiosgames.com<Arrow circle /></a></div>
     <FooterSupport />
     <div className={styles.moonHorizon} aria-hidden="true" data-moon><div className={styles.moonCamera}><div className={styles.moonDrift} data-moon-drift><img className={styles.moonTexture} src="/assets/footer-moon.webp" width="2172" height="724" alt="" loading="lazy" decoding="async" /></div></div></div>
     <div className={footerStyles.signature} data-footer-brand><div className={footerStyles.logo}><BrandArt /></div><p className={footerStyles.name} translate="no">Midnight Studios</p><p className={footerStyles.slogan}>Imagination never sleeps</p></div>
